@@ -1,0 +1,1 @@
+Welcome to the BaekJoon_programmers_algorithm_pratice wiki!
